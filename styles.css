@@ -1,0 +1,16 @@
+h1 {background-color: blue;
+text-align: center;}
+h1:hover {background-color: red;
+}
+.green {background-color: green;}
+#orange {background-color: orange;}
+p:hover{background-color: pink !important; opacity: 0.6;
+}
+p {text-align:left;
+    font-weight: bold;
+}
+img{display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 10%;
+}
